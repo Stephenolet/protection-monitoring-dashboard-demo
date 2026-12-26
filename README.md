@@ -1,8 +1,8 @@
-# ELIPAR Protection Monitoring Dashboard, Synthetic Demo
+# Protection Monitoring Dashboard, Synthetic Demo
 
-This is a standalone portfolio demonstration of the ELIPAR protection monitoring dashboard pattern. It models aggregate reporting, fictional site and service-area filters, target progress, and example data-quality checks. The demo code is released under the MIT License.
+This is a standalone portfolio demonstration of a protection monitoring dashboard pattern. It models aggregate reporting, fictional site and service-area filters, target progress, and example data-quality checks. The demo code is released under the MIT License.
 
-All site labels, service measures, and values are fictional. The package has no connection to CommCare, DHIS2, IRC systems, a database, or a live server. It contains no participant-level records, real household identifiers, real coordinates, credentials, or production configuration.
+All site labels, service measures, and values are fictional. The package has no connection to CommCare, DHIS2, organisational systems, a database, or a live server. It contains no participant-level records, real household identifiers, real coordinates, credentials, or production configuration.
 
 ## Run the demo
 
@@ -18,7 +18,7 @@ Open `index.html` in a current desktop or mobile browser. The page uses local CS
 
 ## Scope and limits
 
-This demo shows a dashboard pattern, not the production ELIPAR system. It does not establish programme results, beneficiary counts, or the performance of any real site. It is not for operational use.
+This demo shows a dashboard pattern, not a production system. It does not establish programme results, beneficiary counts, or the performance of any real site. It is not for operational use.
 
 ## Attribution
 
